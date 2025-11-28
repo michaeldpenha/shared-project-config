@@ -20,6 +20,9 @@ build
 .env.local
 .env.*.local
 
+# NPM Configuration (contains secrets)
+.npmrc
+
 # Logs
 logs
 *.log
