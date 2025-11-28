@@ -1,0 +1,18 @@
+{
+  "name": "@michaeldpenha/nats-events",
+  "version": "1.0.1",
+  "description": "Shared NATS event definitions",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,49 @@
+# Dependencies
+node_modules
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Build outputs
+dist
+build
+*.tsbuildinfo
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Changesets
+.changeset/pre.json
+.changeset/pre.mjs
+
+# Coverage
+coverage
+.nyc_output
+
+# OS
+Thumbs.db
+
+# Keep packages folder tracked
+!packages/
+!packages/*/src/
+!packages/*/package.json
+!packages/*/tsconfig.json
+
+# But ignore node_modules in packages
+packages/*/node_modules

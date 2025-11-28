@@ -1,0 +1,14 @@
+{
+  "name": "@michaeldpenha/husky-templates",
+  "version": "1.0.1",
+  "description": "Shared husky hook templates",
+  "files": [
+    "pre-commit",
+    "commit-msg"
+  ],
+  "dependencies": {
+    "husky": "^8.0.0",
+    "commitlint": "^17.0.0",
+    "lint-staged": "^13.0.0"
+  }
+}

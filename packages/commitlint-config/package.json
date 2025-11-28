@@ -1,0 +1,13 @@
+{
+  "name": "@michaeldpenha/commitlint-config",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Shared commitlint configuration",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "dependencies": {
+    "@commitlint/config-conventional": "^17.0.0"
+  }
+}
